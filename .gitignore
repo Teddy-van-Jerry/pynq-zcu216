@@ -1,0 +1,57 @@
+# Build outputs, staging, and temporary directories
+build/
+dist/
+out/
+output/
+work/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# Large SD card images, archives, and checksums
+*.img
+*.img.sha256
+*.img.gz
+*.img.xz
+*.zip
+*.zip.sha256
+*.tar
+*.tar.gz
+*.tar.xz
+*.iso
+
+# Compiled boot, device-tree, and FPGA artifacts
+*.dtb
+*.dtbo
+*.dts
+*.bin
+*.elf
+*.bit
+*.hwh
+*.xsa
+BOOT.BIN
+Image
+u-boot*
+
+# Logs
+*.log
+*.jsonl
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter & IDE / OS metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

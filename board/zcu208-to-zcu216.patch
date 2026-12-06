@@ -1,0 +1,37 @@
+--- zcu208-pynq4.dts
++++ zcu216-pynq4.dts
+@@ -1,12 +1,12 @@
+ /dts-v1/;
+ 
+ / {
+-	compatible = "xlnx,zynqmp-zcu208-revA\0xlnx,zynqmp-zcu208\0xlnx,zynqmp";
++	compatible = "xlnx,zynqmp-zcu216-revA\0xlnx,zynqmp-zcu216\0xlnx,zynqmp";
+ 	#address-cells = <0x02>;
+ 	#size-cells = <0x02>;
+-	model = "ZynqMP ZCU208 RevA";
+-	board = "zcu208";
+-	device_id = "xczu48dr";
++	model = "ZynqMP ZCU216 RevA";
++	board = "zcu216";
++	device_id = "xczu49dr";
+ 	slrcount = <0x01>;
+ 	family = "ZynqMP";
+ 	speed_grade = "2";
+@@ -1179,7 +1179,7 @@
+ 				reg = <0x20>;
+ 				gpio-controller;
+ 				#gpio-cells = <0x02>;
+-				gpio-line-names = "MAX6643_OT_B\0MAX6643_FANFAIL_B\0MIO26_PMU_INPUT_LS\0DAC_AVTT_VOUT_SEL\0\0IIC_MUX_RESET_B\0GEM3_EXP_RESET_B\0MAX6643_FULL_SPEED\0FMCP_HSPC_PRSNT_M2C_B\0\0\0VCCINT_VRHOT_B\0\08A34001_EXP_RST_B\0IRPS5401_ALERT_B\0INA226_PMBUS_ALERT";
++				gpio-line-names = "MAX6643_OT_B\0MAX6643_FANFAIL_B\0MIO26_PMU_INPUT_LS\0\0\0IIC_MUX_RESET_B\0GEM3_EXP_RESET_B\0MAX6643_FULL_SPEED\0FMCP_HSPC_PRSNT_M2C_B\0\0\0VCCINT_VRHOT_B\0\08A34001_EXP_RST_B\0IRPS5401_ALERT_B\0INA226_PMBUS_ALERT";
+ 			};
+ 
+ 			i2c-mux@75 {
+@@ -2640,7 +2640,7 @@
+ 	chosen {
+ 		bootargs = "root=/dev/mmcblk0p2 rw earlyprintk rootfstype=ext4 rootwait devtmpfs.mount=1 uio_pdrv_genirq.of_id=\"generic-uio\" clk_ignore_unused";
+ 		stdout-path = "serial0:115200n8";
+-		pynq_board = "ZCU208";
++		pynq_board = "ZCU216";
+ 	};
+ 
+ 	aliases {
